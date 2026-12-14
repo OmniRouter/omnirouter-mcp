@@ -1,0 +1,25 @@
+{
+  "name": "omnirouter-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio bridge to OmniRouter image and video APIs",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "omnirouter-mcp": "server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "media.mjs",
+    "assets.mjs",
+    "client-config.mjs",
+    "README.md",
+    "client.example.json"
+  ],
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

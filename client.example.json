@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "omnirouter": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/omnirouter-mcp/server.mjs"
+      ]
+    }
+  }
+}
